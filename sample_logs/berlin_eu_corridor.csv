@@ -1,0 +1,6 @@
+session_id,charger,duration_min,kwh,notes
+BER-601,Bay-E1,39,27.4,Normal EU corridor charge
+BER-602,Bay-E2,50,2.2,Grid load derating active
+BER-603,Bay-E3,44,31.0,Normal EU corridor charge
+BER-604,Bay-E4,35,0.2,Connector lock error
+BER-605,Bay-E5,31,21.6,Normal EU corridor charge

@@ -1,0 +1,7 @@
+session_id,charger,duration_min,kwh,notes
+LDN-301,Bay-1,25,18.2,Normal rapid charge
+LDN-302,Bay-2,45,0.3,Stalled handshake early cutoff
+LDN-303,Bay-3,32,22.0,Normal rapid charge
+LDN-304,Bay-4,38,26.7,Normal rapid charge
+LDN-305,Bay-5,44,30.1,Normal rapid charge
+LDN-306,Bay-6,29,20.5,Normal rapid charge

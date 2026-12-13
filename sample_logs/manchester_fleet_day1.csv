@@ -1,0 +1,6 @@
+session_id,charger,duration_min,kwh,notes
+MCR-201,Bay-A1,35,24.8,Normal fast charge
+MCR-202,Bay-A2,52,2.0,Thermal derating detected at 12m
+MCR-203,Bay-B1,40,28.1,Normal fast charge
+MCR-204,Bay-B2,60,1.5,Voltage drop trickle charge
+MCR-205,Bay-C1,28,19.4,Normal fast charge

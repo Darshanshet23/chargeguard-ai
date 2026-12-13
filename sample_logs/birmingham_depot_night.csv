@@ -1,0 +1,5 @@
+session_id,charger,duration_min,kwh,notes
+BHX-401,Bay-N1,45,31.5,Overnight fleet top-up
+BHX-402,Bay-N2,50,34.0,Overnight fleet top-up
+BHX-403,Bay-N3,36,25.2,Overnight fleet top-up
+BHX-404,Bay-N4,42,29.8,Overnight fleet top-up

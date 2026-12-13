@@ -1,0 +1,8 @@
+session_id,charger,duration_min,kwh,notes
+EDI-501,Bay-1,33,21.9,Normal fast charge
+EDI-502,Bay-2,48,1.9,Controller fault code E-42
+EDI-503,Bay-3,22,0.4,Session aborted by EVSE
+EDI-504,Bay-4,41,27.3,Normal fast charge
+EDI-505,Bay-5,58,2.4,Power derating in cold weather
+EDI-506,Bay-6,37,25.1,Normal fast charge
+EDI-507,Bay-7,30,20.8,Normal fast charge
