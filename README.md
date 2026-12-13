@@ -27,7 +27,7 @@ chargeguard-ai/
 ├── sample_logs/            # Synthetic UK/EU EV charging session CSVs for testing
 ├── requirements.txt        # Python dependencies
 ├── Procfile                # Render / Railway start command
-└── .env.example            # Environment variable template
+└── .env            # Environment variable template
 ```
 
 ---
